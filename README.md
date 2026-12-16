@@ -1,6 +1,6 @@
 # MACOS-01 — The Golden Gate Gauntlet
 
-> **An agent-run benchmark that tests macOS itself — not the agent.**
+> **An agent-run benchmark that tests macOS itself.**
 > The agent is the measuring instrument. macOS is the thing being graded:
 > its speed, stability, default apps, window management, permissions,
 > search, automation, resource use, and recovery from failure.
